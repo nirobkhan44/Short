@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Techno Clip</string>
+    <string name="tab_framing">Framing</string>
+    <string name="tab_templates">Templates</string>
+    <string name="tab_text">Text</string>
+    <string name="export_video">Export</string>
+    <string name="batch_export">Batch Export</string>
+    <string name="final_preview">Final Preview</string>
+    <string name="split_mode">Split</string>
+    <string name="pip_mode">PIP</string>
+    <string name="trim_mode">Trim</string>
+    <string name="centered_action">Centered</string>
+    <string name="demo_source">Demo Source</string>
+    <string name="upload_video">Upload Video</string>
+    <string name="load_url">Load URL</string>
+    <string name="suggest_facecam">Suggest face-cam</string>
+    <string name="main_crop">Main Crop</string>
+    <string name="facecam_box">Facecam Box</string>
+    <string name="settings_title">Editor Settings</string>
+</resources>

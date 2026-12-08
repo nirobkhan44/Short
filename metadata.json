@@ -1,0 +1,6 @@
+{
+  "name": "Techno Clip",
+  "description": "Vertical video clip editor with split/PIP framing, 72 kinetic caption templates, timeline trimming, social overlays, and MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
